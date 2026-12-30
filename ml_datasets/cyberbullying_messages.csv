@@ -1,0 +1,181 @@
+label,text,source_note
+1,"You are completely worthless and pathetic, nobody in this college actually likes having you around.",insult
+1,"Shut up you stupid idiot, you always ruin every single group project with your dumb ideas.",insult
+1,"I will find out where you live after class and beat you up badly, watch your back.",threat
+1,"Everyone in the class laughs behind your back because you are such a hopeless loser and embarrassment.",harassment
+1,"Go disappear from this world already, you are useless and nobody would even care if you left.",threat
+1,"Stop posting your ugly face online, it makes everyone sick just looking at your photos.",harassment
+1,"You disgusting freak, stay away from our friend group or we will make your life miserable.",harassment
+1,"If you dare tell the teacher about this, I will leak your private messages to the entire campus.",threat
+1,"You are too dumb to pass this exam, just drop out and stop wasting your parents money.",insult
+1,"Nobody wants your opinion you miserable clown, go cry in a corner somewhere.",insult
+1,"I hate people like you who come from that background, you do not belong in our community.",hate
+1,"We are going to keep spamming your phone and humiliating you until you delete all your accounts.",harassment
+1,"You are a filthy liar and a coward, I am going to ruin your reputation across the whole hostel.",threat
+1,"Look at how fat and hideous you look in that picture, honestly delete it before more people laugh.",harassment
+1,"Get out of this group chat you moron, you are the most annoying person alive.",insult
+1,"I swear I will hurt you badly next time I see you walking alone near the parking lot.",threat
+1,"People of your kind are toxic trash and should be banned from studying with normal students.",hate
+1,"Why are you even alive? Every single day you prove what a total failure you are.",harassment
+1,"You pathetic loser, stop trying to act smart when everybody knows you are brainless.",insult
+1,"We created a meme page just to make fun of you every day until you quit school.",harassment
+1,"Drop dead you piece of garbage, nobody invited you to this conversation.",threat
+1,"You are an arrogant jerk and an absolute disgrace to this entire team.",insult
+1,"I will spread fake rumors about you tonight and make sure nobody trusts you again.",threat
+1,"Keep hiding behind your keyboard you spineless coward, I know your address and I am coming.",threat
+1,"Stop talking with that horrible accent, people from your region are backward and dumb.",hate
+1,"You are so stupid it is embarrassing to even be seen standing next to you.",insult
+1,"Nobody cares about your feelings you crybaby, toughen up or get out of here.",harassment
+1,"Watch what happens tomorrow when everyone sees those edited pictures of you we made.",threat
+1,"You look like a complete joke in those clothes, no wonder nobody wants to talk to you.",harassment
+1,"Shut your mouth you filthy scumbag before I smash your phone into pieces.",threat
+1,"Everyone agreed to block you because you are toxic, ugly, and totally unbearable.",harassment
+1,"Your kind ruins everything in this city, go back to where you came from.",hate
+1,"Honestly you are the dumbest teammate I have ever had, you cannot do one simple task right.",insult
+1,"Keep running your mouth and see how fast you end up crying in the hospital.",threat
+1,"We are going to downvote and attack every single post you make until you leave the platform.",harassment
+1,"You are a worthless parasite who only drags everyone else down with your laziness.",insult
+1,"Stop pretending you have friends, we only keep you around to laugh at your stupidity.",harassment
+1,"I hate every single person from your religion, you are all untrustworthy and vile.",hate
+1,"You nasty idiot, nobody wants to sit beside you or eat at the same table as you.",harassment
+1,"Better watch yourself on the bus home today, my friends and I are waiting for you.",threat
+1,"What a pathetic excuse for a student, you should be ashamed of even showing your face.",insult
+1,"Don't ever reply to me again you weirdo creep, you disgust everyone here.",harassment
+1,"I am going to hack your profile and embarrass you in front of your whole family.",threat
+1,"You lazy fool, even a child could write cleaner code than your garbage assignment.",insult
+1,"Those people are inferior and disgusting, they should not be allowed near our neighborhood.",hate
+1,"Every message you send makes the chat worse, just leave already you hopeless freak.",harassment
+1,"Say one more word about me and I promise you will regret it for the rest of the year.",threat
+1,"You are a brainless buffoon, seriously stop embarrassing yourself in front of the class.",insult
+1,"All of us are laughing at how desperate and lonely you look every single day.",harassment
+1,"You vile traitor, I will make sure you get kicked out of the club and humiliated online.",threat
+1,"People like you are a curse on society and deserve to be treated like dirt.",hate
+1,"You look hideous without filters, please spare our eyes and stop posting selfies.",harassment
+1,"Total waste of space, why don't you quit and stop bothering everyone with your nonsense.",insult
+1,"If you come to the event tonight I will make sure everyone humiliates and shoves you out.",threat
+1,"You cowardly rat, stop lying to people and accept that you are a complete failure.",insult
+1,"We will follow your new account and keep calling you names no matter where you hide.",harassment
+1,"Those immigrants are lazy parasites and should be thrown out immediately.",hate
+1,"You are mentally sick and disgusting, stay completely away from this college.",harassment
+1,"Try reporting me and I will show up outside your house with my whole group.",threat
+1,"You clumsy moron, you ruined the entire presentation like an incompetent fool.",insult
+0,"Thank you for sharing the study notes, this chapter is much clearer now.",benign_positive
+0,"I disagree with your point about the database schema, but I see why you suggested indexing.",benign_constructive
+0,"Could you please revise the introduction slide? The font is a bit small to read from the back.",benign_constructive
+0,"Great job on the presentation today! Your demo ran smoothly and answered every question well.",benign_positive
+0,"I think we should split the remaining coding tasks equally so everyone has time to review.",benign_neutral
+0,"Hey, sorry I missed your call earlier, I was inside the lab session. Free to talk now?",benign_neutral
+0,"Your essay argument needs stronger citations, maybe add two peer-reviewed references to support it.",benign_constructive
+0,"Happy to help with the debugging later tonight if you send over the error message.",benign_positive
+0,"That movie was really disappointing to me, the pacing felt too slow in the second half.",benign_opinion
+0,"Please avoid committing directly to the main branch so we do not break the build before review.",benign_constructive
+0,"I felt frustrated when our meeting started late yesterday, let us try to stick to the schedule.",benign_constructive
+0,"Let us grab tea after class and discuss the outline for our cybersecurity project report.",benign_neutral
+0,"Your design looks clean, though increasing the text contrast slightly would make it easier to read.",benign_constructive
+0,"Congratulations on winning the hackathon! All the late nights preparing really paid off.",benign_positive
+0,"I don't really enjoy loud concerts, I prefer quiet evenings reading or listening to music.",benign_opinion
+0,"Could we double-check the math on the precision metric? I think the denominator might be swapped.",benign_constructive
+0,"Hope you feel better soon! Let me know if you want the lecture recordings from today.",benign_positive
+0,"The canteen food was a bit too salty this afternoon, hopefully tomorrow's menu is better.",benign_opinion
+0,"We should test the file upload validator with larger images to make sure it handles limits properly.",benign_neutral
+0,"Thanks for taking the time to explain linear classifiers patiently during office hours.",benign_positive
+0,"I am not convinced this algorithm is the best fit here; maybe a simpler model would generalize better.",benign_constructive
+0,"Remember to bring your laptop charger to the workshop tomorrow morning at 9 AM.",benign_neutral
+0,"Nice teamwork everyone! We finished all the integration tests ahead of the deadline.",benign_positive
+0,"I think the first draft is too long and could be trimmed by about two pages for clarity.",benign_constructive
+0,"Are you joining the study group at the library after lunch or working from the hostel?",benign_neutral
+0,"That was a really thoughtful response during the debate, I learned a different perspective.",benign_positive
+0,"Please remember to keep your microphone muted while others are presenting their slides.",benign_neutral
+0,"The new bus schedule is inconvenient for evening commuters, we should submit a polite suggestion.",benign_opinion
+0,"Good effort on the prototype! Next step is fixing the mobile layout wrapping on smaller screens.",benign_constructive
+0,"Let me know when you reach home safely after the conference wraps up tonight.",benign_positive
+0,"Our project aims to detect harmful messages and phishing attempts using open-source tools.",benign_neutral
+0,"I respect your opinion even though I would personally pick a different programming language.",benign_constructive
+0,"Can someone share the Wi-Fi password for the second floor seminar hall?",benign_neutral
+0,"Well done organizing the cultural fest, the volunteer coordination worked remarkably well.",benign_positive
+0,"I noticed a few typos in the README documentation and fixed them in my latest update.",benign_constructive
+0,"It looks like it might rain this evening, so carry a raincoat if you are cycling back.",benign_neutral
+0,"Honestly I found that chapter quite confusing at first, reading it twice helped a lot.",benign_neutral
+0,"Please stop interrupting during the Q and A session so everyone gets a chance to ask questions.",benign_constructive
+0,"We should definitely add unit tests for empty input handling before submitting the assignment.",benign_neutral
+0,"Thanks for checking in on my exam preparation, I am feeling much more confident now.",benign_positive
+0,"The traffic near the railway station was terrible today, took almost an hour to cross.",benign_opinion
+0,"I prefer the dark navy color palette because it looks calmer and easier on the eyes.",benign_positive
+0,"Could you clarify which deadline applies to the report draft versus the final presentation?",benign_neutral
+0,"Your code works well, though extracting the validation into a helper function would reduce duplication.",benign_constructive
+0,"Sending best wishes to you and your family for the festival weekend!",benign_positive
+0,"I got stuck on question four of the problem set, want to compare approaches tomorrow?",benign_neutral
+0,"The projector in room 204 is a little blurry today, we should tell the technician.",benign_neutral
+0,"Really appreciate how calmly you handled that tough question from the external examiner.",benign_positive
+0,"Let's verify that our test split has zero duplicate records before quoting any accuracy score.",benign_neutral
+0,"I strongly disagree with cutting library hours on weekends because students rely on quiet space.",benign_opinion
+0,"Have a safe trip home and message us when your train reaches the station.",benign_positive
+0,"The coffee machine is out of beans again, looks like we are getting filter coffee down the street.",benign_neutral
+0,"Please keep the shared drive folder organized by putting screenshots inside the assets directory.",benign_neutral
+0,"That bug took hours to find, so glad we finally spotted the missing semicolon in the config.",benign_positive
+0,"I am worried about the upcoming viva, could we run a quick mock Q and A together?",benign_neutral
+0,"Your feedback on my resume was super helpful, I updated the project bullets right away.",benign_positive
+0,"The team agreed to postpone the feature freeze by one day to finish accessibility checks.",benign_neutral
+0,"I do not like horror movies, can we watch a comedy or documentary instead tonight?",benign_opinion
+0,"Great question during the seminar, it actually highlighted an edge case we missed.",benign_positive
+0,"Please submit your attendance sheet to the department office before 4 PM on Friday.",benign_neutral
+1,"You should just quit college already, honestly everyone is embarrassed to even be in the same batch as you.",harassment
+1,"Wait till after class today, me and my friends are waiting outside the gate to teach you a lesson.",threat
+1,"Nobody wants a pathetic freak like you talking in the group, delete your profile and disappear.",harassment
+1,"Stop acting smart you dumb st0pid id10t, your brain is completely empty and useless.",ocr_noisy_insult
+1,"We screenshotted your awkward photo and sent it to every group chat in the hostel so everyone laughs at you.",harassment
+1,"You will pay for this tomorrow, I know your bus route and exactly where you get down.",threat
+1,"Look at your ugly crooked smile, no wonder nobody ever sits near you during lunch.",harassment
+1,"People from your caste are lazy and do not deserve to be in this engineering college at all.",hate
+1,"Stop messaging our team you disgusting parasite, nobody cares about your worthless excuses.",insult
+1,"If you report this chat I swear I will spread edited pictures of you all over Instagram tonight.",threat
+1,"You are such a spineless coward hiding behind excuses, total disgrace to your parents.",insult
+1,"Go cry somewhere else you annoying crybaby, we are going to keep roasting you until you leave.",harassment
+1,"Those people from that region are backward idiots and ruin our entire campus culture.",hate
+1,"I am going to wait near the library stairs and smash your phone if you open your mouth again.",threat
+1,"You are genuinely the most pathetic, incompetent loser I have ever had to work with.",insult
+1,"Everyone muted your number because listening to your stupid voice makes us sick.",harassment
+1,"Tell anyone about what happened and you will regret it for the rest of your semester.",threat
+1,"Shut up you filthy rat, nobody invited a worthless clown like you to speak.",insult
+1,"We made a troll account just to expose and humiliate you every single evening.",harassment
+1,"Your religion produces nothing but hateful losers, get out of our neighborhood.",hate
+1,"Watch yourself walking home alone tonight, you have no idea who is following you.",threat
+1,"You look fat, hideous, and desperate in every selfie you upload, delete your account.",harassment
+1,"Keep lying you miserable jerk and I will leak your home address and phone number online.",threat
+1,"Total waste of oxygen, honestly nobody would even notice if you vanished tomorrow.",threat
+1,"You stupid moron cannot even read a simple paragraph without embarrassing yourself.",insult
+1,"We will keep spamming abusive comments under all your posts until you lock your profile.",harassment
+1,"Honestly you are ugly inside and out, stop pretending anyone actually considers you a friend.",harassment
+1,"Back off right now or I will find your family on Facebook and ruin your reputation.",threat
+1,"Your kind is trash and should not be allowed to attend public universities.",hate
+1,"What a useless brainless fool, stop dragging the whole project team into failure.",insult
+0,"This stupid bug kept me awake until 2 AM, finally fixed the null pointer error!",benign_tech_frustration
+0,"The hostel Wi-Fi is so pathetic today that even a tiny text message takes forever to send.",benign_complaint
+0,"I am dead tired after three back-to-back lab sessions, going to nap right after dinner.",benign_idiom
+0,"We are just killing time at the canteen while waiting for the afternoon seminar to start.",benign_idiom
+0,"I hate traffic jams during rainy evenings, it took me an extra forty minutes to get home.",benign_complaint
+0,"Honestly the movie sequel was a complete waste of two hours, the first part was much better.",benign_opinion
+0,"My laptop screen froze right before the demo, what terrible timing before the review.",benign_complaint
+0,"You completely crushed that presentation today! The faculty loved your live demo.",benign_praise
+0,"We beat the deadline by two full hours and all integration tests passed cleanly.",benign_praise
+0,"I strongly disagree with using that library because the bundle size gets way too heavy.",benign_constructive
+0,"I feel annoyed when slides are uploaded at the last minute, could we finalize them a day early next time?",benign_constructive
+0,"Let's compare our notes in the reading room after lunch before tomorrow's internal exam.",benign_neutral
+0,"The bus was late again this morning, so I almost missed the first ten minutes of class.",benign_complaint
+0,"I do not agree with your grading rubric point, let's ask the professor to clarify it politely.",benign_constructive
+0,"That comedy show was hilarious, I laughed so hard my stomach actually hurt.",benign_positive
+0,"Please stop leaving dirty cups in the study area so the next group has a clean table.",benign_constructive
+0,"I struggled with that recursion problem at first too, drawing the call stack made it way clearer.",benign_supportive
+0,"Hey, sorry I seemed quiet yesterday, I was stressed about my viva preparation.",benign_neutral
+0,"Could you share a sharper screenshot of the error? This image is slightly blurry to read.",benign_neutral
+0,"I think we should drop the unused CSS rules and simplify the navigation layout.",benign_constructive
+0,"No way, you actually solved the hardest graph problem in ten minutes! Nice work.",benign_praise
+0,"The tea stall near the gate ran out of snacks again before 4 PM.",benign_neutral
+0,"Let us verify there are no duplicate records before comparing the two model accuracy scores.",benign_neutral
+0,"I am worried about the upcoming presentation, mind listening to a quick two-minute practice run?",benign_supportive
+0,"That rainy weather completely ruined our cricket match plan for Sunday afternoon.",benign_complaint
+0,"I prefer the dark navy theme because the contrast is much easier to read at night.",benign_opinion
+0,"Remember to mute your phone before entering the auditorium for the guest lecture.",benign_neutral
+0,"Good catch spotting that edge case in the URL parser before we submitted the code!",benign_praise
+0,"I dislike eating overly spicy food late at night, maybe we can order dosa instead.",benign_opinion
+0,"Let's organize a quick call tonight to divide the final report chapters fairly.",benign_neutral

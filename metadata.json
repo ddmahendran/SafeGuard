@@ -1,0 +1,6 @@
+{
+  "name": "SafeGuard AI",
+  "description": "Local scam detection, cyberbullying protection, static URL analysis, QR inspection, and screenshot OCR platform with personal scan history and Indian cybersecurity reporting guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

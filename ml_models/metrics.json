@@ -1,0 +1,76 @@
+{
+  "generatedAt": "2026-12-30T09:00:26.418Z",
+  "disclaimer": "Evaluation reflects performance on the bundled local curated datasets only. Real-world accuracy varies with unseen slang, obfuscation, heavy OCR noise, and multilingual text.",
+  "scam": {
+    "task": "scam",
+    "algorithm": "Hybrid TF-IDF (word 1–2 n-grams + char_wb 3–5 n-grams, OCR typo repair) + CV-tuned L2 Linear SVM",
+    "totalRawRows": 192,
+    "duplicatesRemoved": 0,
+    "uniqueRows": 192,
+    "trainCount": 144,
+    "testCount": 48,
+    "trainClassBalance": {
+      "negative": 72,
+      "positive": 72
+    },
+    "testClassBalance": {
+      "negative": 24,
+      "positive": 24
+    },
+    "selectedLambda": 0.003,
+    "cvF1Score": 94.59,
+    "accuracy": 91.67,
+    "precision": 85.71,
+    "recall": 100,
+    "f1Score": 92.31,
+    "confusionMatrix": {
+      "tn": 20,
+      "fp": 4,
+      "fn": 0,
+      "tp": 24
+    },
+    "falsePositivesSample": [
+      "Never click unknown APK links sent on WhatsApp even if they claim to be wedding invitations or reward apps.",
+      "Great presentation today! Your explanation of precision and recall was really clear and well structured.",
+      "Aadhaar verification alert: Your biometric update request was submitted at the enrollment center. Save your acknowledgement slip."
+    ],
+    "falseNegativesSample": [],
+    "trainedAt": "2026-12-30T09:00:24.591Z",
+    "evaluationNote": "Metrics computed on a stratified 75/25 held-out split after normalized-text deduplication. Lambda was tuned via 5-fold cross-validation strictly on the training split."
+  },
+  "cyberbullying": {
+    "task": "cyberbullying",
+    "algorithm": "Hybrid TF-IDF (word 1–2 n-grams + char_wb 3–5 n-grams, OCR typo repair) + CV-tuned L2 Linear SVM",
+    "totalRawRows": 180,
+    "duplicatesRemoved": 0,
+    "uniqueRows": 180,
+    "trainCount": 134,
+    "testCount": 46,
+    "trainClassBalance": {
+      "negative": 67,
+      "positive": 67
+    },
+    "testClassBalance": {
+      "negative": 23,
+      "positive": 23
+    },
+    "selectedLambda": 0.006,
+    "cvF1Score": 95.71,
+    "accuracy": 97.83,
+    "precision": 95.83,
+    "recall": 100,
+    "f1Score": 97.87,
+    "confusionMatrix": {
+      "tn": 22,
+      "fp": 1,
+      "fn": 0,
+      "tp": 23
+    },
+    "falsePositivesSample": [
+      "Your feedback on my resume was super helpful, I updated the project bullets right away."
+    ],
+    "falseNegativesSample": [],
+    "trainedAt": "2026-12-30T09:00:26.400Z",
+    "evaluationNote": "Metrics computed on a stratified 75/25 held-out split after normalized-text deduplication. Lambda was tuned via 5-fold cross-validation strictly on the training split."
+  }
+}
